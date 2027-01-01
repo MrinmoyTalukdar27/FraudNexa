@@ -1,4 +1,4 @@
-# Credit Card Fraud Detection System
+#  FraudNexa :- A Credit Card Fraud Detection System
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/Best_Model-LightGBM-2E8B57)
