@@ -157,8 +157,6 @@ cloudflared tunnel --url http://localhost:8501
 **Mrinmoy Talukdar**  
 Master of Computer Science with Specialization in AI  
 Department of Computer Science and Engineering, Girijananda Chowdhury University, Assam 
-Linkedin:-www.linkedin.com/in/mrinmoy-talukdar-5867ab3b9
 *Guided by Ms. Mala Ahmed, Assistant Professor, Department of CSE, GCU*
-
 LinkedIn: [mrinmoy-talukdar-5867ab3b9](https://www.linkedin.com/in/mrinmoy-talukdar-5867ab3b9)
 
