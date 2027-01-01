@@ -1,7 +1,7 @@
 # Credit Card Fraud Detection System
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![LightGBM](https://img.shields.io/badge/best_Model-LightGBM-2E8B57)
+![LightGBM](https://img.shields.io/badge/Best_Model-LightGBM-2E8B57)
 ![XGBoost](https://img.shields.io/badge/GPU_Benchmark-XGBoost-1E90FF)
 ![Scikit-Learn](https://img.shields.io/badge/Baselines-Scikit--Learn-F7931E?logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Live_App-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
