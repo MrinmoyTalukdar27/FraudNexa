@@ -1,7 +1,7 @@
 # Credit Card Fraud Detection System
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![LightGBM](https://img.shields.io/badge/Champion_Model-LightGBM-2E8B57)
+![LightGBM](https://img.shields.io/badge/best_Model-LightGBM-2E8B57)
 ![XGBoost](https://img.shields.io/badge/GPU_Benchmark-XGBoost-1E90FF)
 ![Scikit-Learn](https://img.shields.io/badge/Baselines-Scikit--Learn-F7931E?logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Live_App-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
@@ -79,7 +79,7 @@ All 29 engineered features are computed strictly from **past transactions only**
 | Logistic Regression (Baseline) | `0.5000` | `0.9875` | `0.3227` | `16.84%` | `91.61%` | `0.2845` | `5.7s` |
 | Random Forest | `0.5000` | `0.9984` | `0.9314` | `73.89%` | `92.21%` | `0.8204` | `156.7s` |
 | XGBoost (NVIDIA CUDA GPU) | `0.6190` | `0.9994` | `0.9735` | `96.35%` | `91.00%` | `0.9360` | `17.1s` |
-| **LightGBM (Champion)** | **`0.1016`** | **`0.9994`** | **`0.9742`** | **`95.39%`** | **`92.68%`** | **`0.9402`** | **`37.5s`** |
+| **LightGBM (Best Model)** | **`0.1016`** | **`0.9994`** | **`0.9742`** | **`95.39%`** | **`92.68%`** | **`0.9402`** | **`37.5s`** |
 
 ### Champion Confusion Matrix (`LightGBM @ 0.1016`)
 - **True Positives (Fraud Caught):** `1,988 / 2,145` (`92.68%`)
@@ -101,7 +101,7 @@ Mini_project_new/
 │   ├── sparkov_cleaned.csv                 # Cleaned & chronologically sorted dataset
 │   └── sparkov_feature_engineered.csv      # Dataset with 29 engineered past-only features
 ├── Models/
-│   ├── fraud_lgbm_model.joblib             # Serialized champion LightGBM model (1.50 MB)
+│   ├── fraud_lgbm_model.joblib             # Serialized LightGBM model (Our Best Model)
 │   └── model_metadata.joblib               # Saved threshold & model metadata
 ├── Notebooks/                              # Execute in the exact order below (1 → 5)
 │   ├── Data_cleaning.ipynb                 # 1. Schema checks, PII removal, timestamp parsing & sort
