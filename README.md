@@ -94,16 +94,43 @@ All 29 engineered features are computed strictly from **past transactions only**
 ## Project Structure
 
 ```text
-├── Data_cleaning.ipynb          # Schema checks, PII removal, timestamp parsing, chronological sort
-├── EDA.ipynb                    # Train-only exploratory analysis & fraud pattern discovery
-├── Feature_Engineering.ipynb    # 29 past-only temporal, velocity, and rolling spending features
-├── Data_preprocessing.ipynb     # One-Hot & train-only frequency encoding, StandardScaler, float32
-├── Model_Training.ipynb         # 4-model training, threshold tuning, PR curves, confusion matrix
+Mini_project_new/
+├── Dataset/
+│   ├── fraudTrain.csv                      # Raw Sparkov training transactions
+│   ├── fraudTest.csv                       # Raw Sparkov testing transactions
+│   ├── sparkov_cleaned.csv                 # Cleaned & chronologically sorted dataset
+│   └── sparkov_feature_engineered.csv      # Dataset with 29 engineered past-only features
 ├── Models/
-│   └── fraud_lgbm_model.joblib  # Serialized champion LightGBM model (1.50 MB)
-└── Streamlit/
-    └── app.py                   # Real-time fraud scoring & TreeSHAP explainability web app
+│   ├── fraud_lgbm_model.joblib             # Serialized champion LightGBM model (1.50 MB)
+│   └── model_metadata.joblib               # Saved threshold & model metadata
+├── Notebooks/                              # Execute in the exact order below (1 → 5)
+│   ├── Data_cleaning.ipynb                 # 1. Schema checks, PII removal, timestamp parsing & sort
+│   ├── EDA.ipynb                           # 2. Train-only exploratory data analysis
+│   ├── Feature_Engineering.ipynb           # 3. 29 past-only velocity, rolling & temporal features
+│   ├── Data_preprocessing.ipynb            # 4. One-Hot & frequency encoding, scaling & float32 split
+│   └── Model_Training.ipynb                # 5. 4-model training, threshold tuning & evaluation
+├── Processed_Data/
+│   ├── feature_names.joblib                # Ordered 48 final feature names
+│   ├── freq_maps.joblib                    # Train-only frequency encoding maps
+│   ├── scaler.joblib                       # StandardScaler fitted on X_train
+│   ├── X_train.joblib                      # Preprocessed training features
+│   ├── X_test.joblib                       # Preprocessed testing features
+│   ├── y_train.joblib                      # Training labels
+│   └── y_test.joblib                       # Testing labels
+├── Streamlit/
+│   └── app.py                              # Real-time fraud scoring & TreeSHAP web app
+├── .gitattributes
+├── .gitignore
+└── README.md
 ```
+
+### Notebook Execution Order
+To reproduce the full pipeline from raw CSVs, run the notebooks inside `Notebooks/` in this exact sequence:
+1. `Notebooks/Data_cleaning.ipynb`
+2. `Notebooks/EDA.ipynb`
+3. `Notebooks/Feature_Engineering.ipynb`
+4. `Notebooks/Data_preprocessing.ipynb`
+5. `Notebooks/Model_Training.ipynb`
 
 ---
 
@@ -154,9 +181,8 @@ cloudflared tunnel --url http://localhost:8501
 
 ## Author
 
-**Mrinmoy Talukdar**  
-Master of Computer Science with Specialization in AI  
-Department of Computer Science and Engineering, Girijananda Chowdhury University, Assam 
-*Guided by Ms. Mala Ahmed, Assistant Professor, Department of CSE, GCU*
-LinkedIn: [mrinmoy-talukdar-5867ab3b9](https://www.linkedin.com/in/mrinmoy-talukdar-5867ab3b9)
-
+**Mrinmoy Talukdar**<br>
+Master of Computer Science with Specialization in AI<br>
+Department of Computer Science and Engineering, Girijananda Chowdhury University, Assam<br>
+*Guided by Ms. Mala Ahmed, Assistant Professor, Department of CSE, GCU*<br>
+**LinkedIn:** [mrinmoy-talukdar-5867ab3b9](https://www.linkedin.com/in/mrinmoy-talukdar-5867ab3b9)
