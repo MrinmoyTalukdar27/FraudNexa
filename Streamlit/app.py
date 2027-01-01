@@ -482,7 +482,7 @@ def build_feature_row(amt, category, hour, card_amt_sum_24h):
 st.markdown(
     """
     <div class="top-nav">
-        <div class="nav-brand">FRAUD<span>SHIELD</span> // ML SYSTEM</div>
+        <div class="nav-brand">Fraud<span>Nexa</span></div>
         <div class="nav-links">
             <a class="nav-btn" href="#about">About</a>
             <a class="nav-btn" href="#tools">Tools</a>
