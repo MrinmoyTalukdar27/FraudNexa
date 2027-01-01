@@ -7,7 +7,7 @@
 ![Streamlit](https://img.shields.io/badge/Live_App-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![PR-AUC](https://img.shields.io/badge/Test_PR--AUC-0.9742-E0A93B)
 
-An end-to-end, leak-free machine learning pipeline and real-time **Streamlit** web application for detecting fraudulent credit card transactions under extreme **171.8:1** class imbalance. Trained and evaluated on **1,852,394** chronological transactions from the Sparkov dataset, the champion **LightGBM** model achieves **0.9742 PR-AUC**, **92.68% recall**, and **95.39% precision**—catching **1,988 of 2,145** unseen frauds with only **96 false alarms (0.02% FPR)**—and explains every live decision with built-in **TreeSHAP**.
+An end-to-end, leak-free machine learning pipeline and real-time **Streamlit** web application for detecting fraudulent credit card transactions under extreme **171.8:1** class imbalance. Trained and evaluated on **1,852,394** chronological transactions from the Sparkov dataset, Our Best model **LightGBM** achieves **0.9742 PR-AUC**, **92.68% recall**, and **95.39% precision**—catching **1,988 of 2,145** unseen frauds with only **96 false alarms (0.02% FPR)**—and explains every live decision with built-in **TreeSHAP**.
 
 ---
 
