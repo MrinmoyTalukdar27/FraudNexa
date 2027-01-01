@@ -7,7 +7,7 @@ import streamlit as st
 # 1. Page Configuration (Edge-to-Edge Dark Portfolio Layout)
 # -----------------------------------------------------------------------------
 st.set_page_config(
-    page_title="Credit Card Fraud Detection System",
+    page_title=" FraudNexa",
     page_icon="🛡️",
     layout="wide",
     initial_sidebar_state="collapsed",
